@@ -29,3 +29,36 @@ This file records public project context, durable preferences, and working instr
 
 - **MiniSTEP:** The map and sprite update is live from [`798b1b5`](https://github.com/tanjbmath/kids/commit/798b1b5fe0109f8c2549789ee805d4b2f272e3df). All 280 tests passed and the question banks were unchanged. Next preview: an unobtrusive map control to find Fox Cottage when it is offscreen; do not confuse it with the existing button that exits to the learning screen.
 - **Lumvee:** The approved gradual-seasons release is [`ad56183`](https://github.com/tanjbmath/lumvee2/commit/ad561836116b2df393729acf311c1b63b1c53713). All 422 runnable tests passed, with one emulator-only skip. Check the [Pages workflow run](https://github.com/tanjbmath/lumvee2/actions/runs/49573866852) and the live site before treating a pushed revision as deployed.
+
+## Owner profile and working preferences
+
+- JB (Tan Jun Bin), based in Malaysia (Asia/Kuala_Lumpur). Mathematics lecturer/teacher at UTAR, foundation/pre-university level. Communicates in English; also works in Bahasa Melayu and Chinese for teaching materials and message polishing.
+- Passion: building web-based learning tools for pre-university students and educational games for primary-school kids. Teaches colleagues creating projects on the free tier, so showcase/projects should stay free-tier where possible; paying for a domain defeats that purpose.
+- Working style: short, direct instructions and one-line approvals. Keep status short, concrete and verifiable: what is built, what is on main, what is live, what action (if any) is needed from JB. When he asks for shorter, go much shorter. Prefer concise, practical, human-readable explanations with clear trade-offs, simple explanations of maths concepts for students, natural user-like writing when rephrasing, and budget-friendly options with durability/warranty/low running costs.
+- Recurring work topics: probability & statistics, calculus, matrices, exam/question design, OBE/course-outcome (CO) attainment, marks analysis, remedial classes, meeting minutes, UTAR Chess Open organisation (Swiss pairings, tie-breakers, prize formulas, posters, speeches).
+- Creates multilingual (English/BM/Chinese) learning materials for young children and primary-school kids: Standard 1–2 maths/language, simple sentences, vocabulary games. MiniSTEP is suitable for Malaysian children.
+- Interests that may inform suggestions: investing (ETFs, Malaysian/US/China shares), cars, Android/budget tech, Shopee/budget shopping, RPG/strategy/idle games, AI tools and coding assistants, anime/Ghibli-style image generation.
+
+## Standing instructions for agents
+
+- This repo (`tanjbmath/tanjb`, AGENTS.md) is the shared handoff for preferences and project instructions across AI agents. Read it first, update it with durable public decisions, and do not put credentials, student records, private conversations, health/family details, or private account data here.
+- Verify before reporting: check remote main / live rendering / thread state before saying shipped, sent, or done. Own errors plainly. State what is live, what is pending, and whether JB must act.
+- Approvals: show previews and get approval before pushing/shipping visual or MiniSTEP work, unless JB explicitly waives previews for a named batch. Audit previews against JB's rules before sending them. Accept "no need" / "stop" immediately; do not re-nudge closed loops or revive stopped checks.
+- Outbound messages (email, Teams, Reddit, etc.) only after JB approves the exact content/destination, unless he has set a standing scheduled task for it. Verify an email reply is truly in the original thread before sending/reporting.
+- Deletion/cleanup is staged: list first, flag sole-copy personal documents, get scoped approval, verify backup before trashing, state Trash is recoverable (not permanent), report partial failures plainly.
+- Monitoring is monitor-only unless JB explicitly says buy/book/send. Never purchase, cart, or push a bundle to beat a target on a watch.
+- Quiet hours: no routine updates 21:00–06:00 Asia/Kuala_Lumpur; hold attention items to morning, unless JB explicitly asks to be pinged that night for a specific blocker.
+- Prefer online talks over in-person talks when flagging opportunities.
+
+## Project notes from imported memory
+
+- **MiniSTEP** (`tanjbmath/kids`, ministep.web.app): kids learning web app, Firebase. Houses include Sentence Builder, Arithmetic Practice, Picture Pal, Word Detective, Story Blanks, Math Quiz, Word Match, Daily Practice, Chinese reading SJKC Years 1–3. Lumvee embeds Sentence Builder, Word Match and Word Detective via `lumvee-quiz.html`; keep that bridge working and do not load Firebase/village renderer in the embed.
+  - Story Blanks: keep original question architecture unchanged — only attach illustrations on top. No changes to story text, IDs, blanks, word banks, answers, explanations, hints, or scoring. Re-check counts in images.
+  - Pixel village: kids build with collectibles earned by completing 8 quizzes from the same house; 7 houses award different types, higher difficulty = rarer at higher chance, Picture Pal is easy. Collectibles go to storage, then drag onto map anywhere legal. Buildings/structures strictly front-facing Pokémon-style, varied shapes/sizes, not isometric/top-down. All sprites including terrain, no SVG/code-drawn shapes, check cropping, 32 logical px per tile, depth sorting, river flows with rounded continuous banks, single wide bridge, no central plaza/square plots, starter only Fox Cottage. Bottom tray overlays map; minimising reveals covered map. Animals must not walk through fences/trees/buildings/well; river crossing only via bridge. Well drag-and-drop, building drop clears footprint trees, trees regrow on empty grass. Hold-and-drag (400ms) for map/storage so scrolling does not pick items up; release to drop, no blocking placement bar.
+  - Read-aloud: device-based text-to-speech only; JB decided against ElevenLabs (2026-12-13).
+  - Commercialisation explored, no decision to launch ads/price yet. Do not re-nudge domain purchase.
+- **STEP**: Firebase classroom platform — maths drawing/annotation, assignments, educator dashboard, peer help, cost/read optimisation.
+- **Lumvee / Lumvee: Epochs**: educational idle civilisation game, eras/districts/NPCs/co-op ideas, embeds MiniSTEP quizzes. Child-friendly readable UI, privacy for weaker learners, polished game-like visuals, free-tier/low running costs.
+- **NumVote** and **UTARSim**: additional education projects; confirm live URLs before publishing links.
+- **Showcase**: free-tier main showcase representing JB's learning tools/games for a colleague workshop; a preview for `tanjbmath.github.io` was drafted but not published, Lumvee/STEP/NumVote URLs to confirm.
+- General project preferences: preserve existing data/question banks, implement changes directly in repos, polished game-like visuals, child-friendly readable UI, privacy for weaker learners, free-tier/low running costs, visual previews before shipping.
