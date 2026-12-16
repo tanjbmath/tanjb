@@ -62,3 +62,15 @@ This file records public project context, durable preferences, and working instr
 - **NumVote** and **UTARSim**: additional education projects; confirm live URLs before publishing links.
 - **Showcase**: free-tier main showcase representing JB's learning tools/games for a colleague workshop; a preview for `tanjbmath.github.io` was drafted but not published, Lumvee/STEP/NumVote URLs to confirm.
 - General project preferences: preserve existing data/question banks, implement changes directly in repos, polished game-like visuals, child-friendly readable UI, privacy for weaker learners, free-tier/low running costs, visual previews before shipping.
+
+## Design tool references
+
+These are optional references for design and review, not required dependencies.
+
+- [Impeccable](https://github.com/pbakaus/impeccable): Review existing screens for usability, accessibility, and mobile layout. Start with a focused critique rather than an automatic redesign.
+- [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md): Use the examples as a structure for writing an original project-specific `DESIGN.md`; don't copy another brand's visual identity.
+- [Emil Kowalski's design skills](https://github.com/emilkowalski/skills): Refine UI motion and feedback, such as button presses, menus, and reward panels.
+- [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill): Explore typography, spacing, colors, and layout when designing a new dashboard or settings screen.
+- [OpenDesign](https://github.com/nexu-io/open-design): Use a separate design workspace for comparing mockups, exploring prototypes, or creating promotional material.
+
+Keep each project's approved visual direction. For games, verify touch controls and rendering performance on Android separately.
