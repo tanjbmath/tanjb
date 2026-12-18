@@ -99,3 +99,7 @@ Keep each project's approved visual direction. For games, verify touch controls 
 ## Handoff snapshot · 2026-12-18 (Malaysia) — GameOn naming
 
 - **GameOn** ([repository](https://github.com/tanjbmath/gameon) · [live build](https://tanjbmath.github.io/gameon/)) is a sibling to **Lumvee: Epochs**. The default town name is **Lumvee**; plan to let players rename it when they start. **Lumvee: Towns & Trials** is the working title, not a final storefront name. **Alderbrook** is an optional name for the nearby woods. This is a naming/design note only: no game, repository, URL, existing save, or showcase change was shipped.
+
+## Handoff snapshot · 2026-12-18 (Malaysia) — loading illustrations
+
+- The approved loading art is live on [Lumvee: Epochs](https://tanjbmath.github.io/lumvee2/) ([release `ea258d8`](https://github.com/tanjbmath/lumvee2/commit/ea258d83bfc3e1badaf6e85e8ad2d586a5a4a956)) and [GameOn / working title Towns & Trials](https://tanjbmath.github.io/gameon/) ([release `53a9c42`](https://github.com/tanjbmath/gameon/commit/53a9c423ca42c8010ef71eb0a01eadd1366ba5ef)). Both illustrations use the games’ existing 3D look as reference, with closer expressions and poses: a correct maths answer helps lift a new roof in Epochs; Vale’s party sets out toward the Moon Gate in GameOn. Verified both deployed picture sources match the intended WebPs and checked phone, desktop and short-landscape layouts. The release changes the art only; loading titles/status, game modes, and saves remain unchanged.
