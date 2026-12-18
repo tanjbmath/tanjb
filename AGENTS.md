@@ -91,3 +91,7 @@ Keep each project's approved visual direction. For games, verify touch controls 
 ## Handoff snapshot · 2026-12-18 (Malaysia) — project showcase
 
 - **Project homepage is live:** [Tan JB’s project showcase](https://tanjbmath.github.io/home/) uses the separate public [`tanjbmath/home` repository](https://github.com/tanjbmath/home), named `home` at JB’s request. It is a single static page introducing and linking STEP, MiniSTEP, NumVote, Tide Chime, Lumvee: Epochs, and GameOn. GitHub Pages serves `main` from the repository root, with no paid domain or backend. [Initial release](https://github.com/tanjbmath/home/commit/777f687151a5e39903ddfaa3147ed9a00e0494bf) was verified in Chrome. Update `index.html` there for future showcase changes and confirm project URLs before adding them.
+
+## Handoff snapshot · 2026-12-18 (Malaysia) — interactive showcase preview
+
+- The [interactive showcase preview](https://tanjbmath.github.io/home/preview/) is posted separately in `tanjbmath/home` at `preview/index.html`; the main homepage is unchanged. Six projects have tap-to-load live panels and full-site links. Chrome smoke check: a round started inside the Tide Chime panel; MiniSTEP and NumVote loaded their public screens, STEP requires sign-in, and Lumvee/GameOn could not render their 3D scenes in the test browser. Keep the full-site escape hatch. Do not present the preview as a replacement homepage without JB's approval.
