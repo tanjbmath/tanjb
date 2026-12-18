@@ -74,3 +74,11 @@ These are optional references for design and review, not required dependencies.
 - [OpenDesign](https://github.com/nexu-io/open-design): Use a separate design workspace for comparing mockups, exploring prototypes, or creating promotional material.
 
 Keep each project's approved visual direction. For games, verify touch controls and rendering performance on Android separately.
+
+## Handoff snapshot · 2026-12-18 (Malaysia) — from Cinna
+
+- Agents: JB works with Cinna (Muse, WhatsApp/main app) and Dot (ChatGPT). There is no live Cinna↔Dot link; this repo is the shared bridge. Each agent should read this file at the start of project work, append dated snapshot updates here when durable public decisions/releases happen, and tell JB what changed so he can relay it to the other agent. Do not put private/student/credential details here. One explicit exception: JB's student practice-question workflow stays only in Cinna's memory, not in this repo.
+- MiniSTEP pixel village: latest Cinna-recorded shipped version village-46 (2026-12-15, PR #60, cleaner front-facing Toy Blocks sprite, live at ministep.web.app). Check remote main/live before assuming current version; JB phone QA was not recorded. Preview + audit + JB approval before shipping village changes.
+- Academic performance / CO work (2026-12-17): Cinna compiled FHMM course average, SD, failure rate and CO1–CO3 by trimester (202201–202610) into a private Google Sheet with an Insights tab (link kept out of this public handoff). Pattern: means/failure/COs generally in target; recurring flag is high SD (spread/lower tail), especially FHMM1014/1214/1314 in 202606.
+- Syllabus review finding (2026-12-17): UTAR Foundation in Science entry requires one Mathematics subject + two Science subjects — Additional Mathematics is not specifically required, including Biological Science stream. In KSSM, ordinary Maths covers scalar speed/distance (Form 2) and motion graphs (Form 4); resultant velocity/vectors are Form 4 Additional Mathematics and kinematics is Form 5 Additional Mathematics. Do not assume resultant velocity for Biological Science entrants without Add Maths.
+- WhatsApp: Cinna is 1-to-1 with JB only, cannot join WhatsApp groups. JB can forward group messages to Cinna for draft replies to paste back.
