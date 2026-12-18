@@ -142,3 +142,7 @@ Keep each project's approved visual direction. For games, verify touch controls 
 ## Handoff snapshot · 2026-12-19 (Malaysia) · Tide Chime showcase refresh
 
 - The [main homepage](https://tanjbmath.github.io/home/) and [interactive preview](https://tanjbmath.github.io/home/preview/) now describe both Tide Chime modes: answer on beat 4 or 5 in Beat Tap, or connect three touching tiles to make a true equation in Cross Link. [Showcase release `748287e`](https://github.com/tanjbmath/home/commit/748287ebfd54b1d4e37b8f4ee1c5016b938be963) changes the two cards’ copy only. Verified both live pages and exercised the embedded Cross Link board on phone and desktop browser layouts. All project links and game code are unchanged.
+
+## Handoff snapshot · 2026-12-19 (Malaysia) · interactive homepage
+
+- JB made the Project Arcade the main [showcase homepage](https://tanjbmath.github.io/home/). [Release `d8e54c7`](https://github.com/tanjbmath/home/commit/d8e54c75af7767666be90ce596b5a5e32f5bee4e) serves the interactive layout from root `index.html`; `/home/preview/` redirects to it and preserves bookmarks (query and section). Maintain only the root page. All six tap-to-load panels, full-site links and project URLs are unchanged; retain the full-site fallback. Verified the deployed HTML and both bundled images, the redirect, all six preview targets, and playable Tide Chime Cross Link in phone and desktop browser layouts.
