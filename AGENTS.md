@@ -111,3 +111,8 @@ Keep each project's approved visual direction. For games, verify touch controls 
 ## Handoff snapshot · 2026-12-18 (Malaysia) — painterly town direction
 
 - JB approved the brighter painterly daytime look for the default Towns & Trials town. [Draft GameOn PR #14](https://github.com/tanjbmath/gameon/pull/14) applies a painted ground texture, cooler edges, pale paths and softer haze while preserving town readability and the night/frost lighting. Built and checked in fresh phone and desktop browser profiles (510 tests passed, one skipped). Classic, dungeons, and the separate darker Moon Gate test are unchanged. This is review work, not a release.
+
+## Handoff snapshot · 2026-12-18 (Malaysia) · GameOn medieval castle
+
+- **Lumvee: Towns & Trials (GameOn):** [Draft PR #15](https://github.com/tanjbmath/gameon/pull/15) implements a civic castle around the town square from the midpoint of Medieval. Townsfolk deliver stone and build the wall runs, corner towers and open street arches one section at a time. It is visual, not a purchase or a new chapter gate. Work pauses while away and resumes from the save.
+- Retain completed walls across era changes. Later buildings search for a wall-free location first and clear only the conflicting sections if space is needed. Existing lots and access are protected; older layouts may leave some gaps. This is separate from the painterly grading PR and is not released.
