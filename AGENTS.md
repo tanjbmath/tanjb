@@ -107,3 +107,7 @@ Keep each project's approved visual direction. For games, verify touch controls 
 ## Handoff snapshot · 2026-12-18 (Malaysia) — showcase refresh
 
 - Updated the [main project showcase](https://tanjbmath.github.io/home/) and its [interactive preview](https://tanjbmath.github.io/home/preview/) in [release `0c0bf5b`](https://github.com/tanjbmath/home/commit/0c0bf5bf390ae01b581374575e29218cbfb45dfb). Both feature the approved loading illustrations and distinguish quiz-powered **Lumvee: Epochs** from the town-and-dungeon RPG **Lumvee: Towns & Trials** (working title for GameOn). The main page keeps its layout and now links to the interactive preview; all six playable project links remain unchanged. Verified both live pages and the two bundled thumbnails.
+
+## Handoff snapshot · 2026-12-18 (Malaysia) — painterly town direction
+
+- JB approved the brighter painterly daytime look for the default Towns & Trials town. [Draft GameOn PR #14](https://github.com/tanjbmath/gameon/pull/14) applies a painted ground texture, cooler edges, pale paths and softer haze while preserving town readability and the night/frost lighting. Built and checked in fresh phone and desktop browser profiles (510 tests passed, one skipped). Classic, dungeons, and the separate darker Moon Gate test are unchanged. This is review work, not a release.
