@@ -151,3 +151,8 @@ Keep each project's approved visual direction. For games, verify touch controls 
 
 - JB plans a future Google Play release of [Tide Chime](https://tanjbmath.github.io/mathchime/) with ad monetization. This is a planning decision only: no date, ad provider, placement, or audience declaration chosen; no implementation or publication requested. Keep the current web game unchanged.
 - For release planning, establish the intended age audience and verify current Google Play ads and Families requirements before selecting an ad setup. Preserve uninterrupted Beat Tap and Cross Link rounds; consider ad placements only outside active play.
+
+## Handoff snapshot · 2026-12-19 (Malaysia) · Monsoon Lanterns
+
+- [Tide Chime](https://tanjbmath.github.io/mathchime/) now offers **Monsoon Lanterns** under **Beat Tap → Mid → Track**. JB supplied his Google Flow Music export and approved the rearranged 90 BPM version: eight five-beat phrases with matching answer chimes on beats 4 and 5. The recording is bundled offline; the sequencer provides a fallback. No changes to Scoring, Cross Link, or ads.
+- [Release `a509784`](https://github.com/tanjbmath/mathchime/commit/a509784117f3b7b0819e6cb7cc013474256c7a00) · [Pages run](https://github.com/tanjbmath/mathchime/actions/runs/50427527465). Type-check, build, and all 19 tests passed. Phone and desktop Chromium layouts verified offline decoding, track preview/stop, round audio, the answer window, pause/resume, and Cross Link. The live standalone matched the verified build. Recheck terms before including the recording in any future monetized release.
