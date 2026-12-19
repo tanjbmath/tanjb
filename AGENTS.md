@@ -146,3 +146,8 @@ Keep each project's approved visual direction. For games, verify touch controls 
 ## Handoff snapshot · 2026-12-19 (Malaysia) · interactive homepage
 
 - JB made the Project Arcade the main [showcase homepage](https://tanjbmath.github.io/home/). [Release `d8e54c7`](https://github.com/tanjbmath/home/commit/d8e54c75af7767666be90ce596b5a5e32f5bee4e) serves the interactive layout from root `index.html`; `/home/preview/` redirects to it and preserves bookmarks (query and section). Maintain only the root page. All six tap-to-load panels, full-site links and project URLs are unchanged; retain the full-site fallback. Verified the deployed HTML and both bundled images, the redirect, all six preview targets, and playable Tide Chime Cross Link in phone and desktop browser layouts.
+
+## Handoff snapshot · 2026-12-19 (Malaysia) · Tide Chime Android plan
+
+- JB plans a future Google Play release of [Tide Chime](https://tanjbmath.github.io/mathchime/) with ad monetization. This is a planning decision only: no date, ad provider, placement, or audience declaration chosen; no implementation or publication requested. Keep the current web game unchanged.
+- For release planning, establish the intended age audience and verify current Google Play ads and Families requirements before selecting an ad setup. Preserve uninterrupted Beat Tap and Cross Link rounds; consider ad placements only outside active play.
