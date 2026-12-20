@@ -166,3 +166,7 @@ Keep each project's approved visual direction. For games, verify touch controls 
 
 - [Project Arcade](https://tanjbmath.github.io/home/) has an **Install app** button in the header ([release `0a853a8`](https://github.com/tanjbmath/home/commit/0a853a85cb82def83eb96c5c906c32b01cf0bd95) · [successful Pages deployment](https://github.com/tanjbmath/home/actions/runs/50502336524)). Uses the browser install prompt where available and menu instructions otherwise; Safari on iPhone uses Share → Add to Home Screen.
 - Installs only the showcase. The manifest and service worker are scoped to `/home/`; the offline shell does not cache or install individual projects. All six live preview destinations and the old preview redirect are unchanged. Tested installability, icon dimensions, offline shell, preview dismissal, mobile help and simulated prompt handling in Chromium; physical phone install was not tested.
+
+## Handoff snapshot · 2026-12-20 (Malaysia) · Tide Chime Pulse Count
+
+- JB added **Pulse Count**, the third mode in [Tide Chime](https://tanjbmath.github.io/mathchime/). Tap shuffled tiles in sequence and on the beat: Count, Odd, Even, or Prime. Rounds default to 60 seconds, with seven targets per wave. [Release `1dd0059`](https://github.com/tanjbmath/mathchime/commit/1dd00596c4920aaaa3b8ffb59dccaeff7a511c7b) updates both standalone HTML copies; the [Pages deployment](https://github.com/tanjbmath/mathchime/actions/runs/50576217132) succeeded. Device playtesting was not done in this check.
