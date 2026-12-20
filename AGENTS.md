@@ -229,3 +229,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - JB wants one short code that friends can use across Wi-Fi and mobile networks, without exchanging reply codes. [Draft PR #6](https://github.com/tanjbmath/mathchime/pull/6) previews Lumvee-style PeerJS Cloud pairing with six characters, host approval, and a manual fallback. It replaces the separate signaling host for this approach; [draft #5](https://github.com/tanjbmath/mathchime/pull/5) remains a self-hosted alternative.
 - All 35 tests passed and simulated two-window browser turn-taking worked. No relay provider is active and production remains unchanged. Before publishing for cross-network play, wire up a TURN relay and verify both Wi-Fi-to-mobile play and the relay fallback.
+
+## Handoff snapshot · 2026-12-20 (Malaysia) · Free relay provisioned for Tide Chime
+
+- A dedicated Metered app has the no-card Global 500 MB monthly trial active, with no paid overages. The dashboard showed its first quota renewal on 20 January 2027. The 20 GB tier requested a card and was not selected.
+- [Draft PR #6](https://github.com/tanjbmath/mathchime/pull/6) includes optional Metered credential delivery in addition to PeerJS Cloud room codes. All 36 tests passed, and a real request returned TURN servers. The cloud browser did not complete relay setup, so no real cross-network game has been verified and the draft has not been published. No provider key is stored in either repo.
