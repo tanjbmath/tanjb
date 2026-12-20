@@ -224,3 +224,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - JB chose six-character room codes for Cross Link co-op. [Draft MathChime PR #5](https://github.com/tanjbmath/mathchime/pull/5) automates the WebRTC invite/reply exchange through an optional HTTPS signaling service. Codes expire after five minutes. Manual invites are still available and remain the live default. No hosting service, relay or new public endpoint has been activated.
 - The HTTP pairing service passed 3 tests and the game passed 31 tests. In a browser test, the real local service paired two windows with a simulated WebRTC channel; real-device and cross-network play still need verification. See [preview and deployment notes](https://github.com/tanjbmath/mathchime/blob/preview/short-room-codes/COOP.md#optional-short-room-codes-staging).
+
+## Handoff snapshot · 2026-12-20 (Malaysia) · Tide Chime online co-op
+
+- JB wants one short code that friends can use across Wi-Fi and mobile networks, without exchanging reply codes. [Draft PR #6](https://github.com/tanjbmath/mathchime/pull/6) previews Lumvee-style PeerJS Cloud pairing with six characters, host approval, and a manual fallback. It replaces the separate signaling host for this approach; [draft #5](https://github.com/tanjbmath/mathchime/pull/5) remains a self-hosted alternative.
+- All 35 tests passed and simulated two-window browser turn-taking worked. No relay provider is active and production remains unchanged. Before publishing for cross-network play, wire up a TURN relay and verify both Wi-Fi-to-mobile play and the relay fallback.
