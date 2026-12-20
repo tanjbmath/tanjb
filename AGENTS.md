@@ -212,5 +212,5 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 ## Handoff snapshot · 2026-12-20 (Malaysia) · Tide Chime co-op preview
 
-- [Draft MathChime PR #4](https://github.com/tanjbmath/mathchime/pull/4) prototypes one shared Cross Link hive for two friends, alternating after a valid link or pass. No timer or leaderboard entries; all existing solo modes are unchanged. Private invite/reply codes exchange WebRTC setup; same-Wi-Fi first, with optional public STUN for direct Internet pairing and no configured relay or signing service.
+- [Draft MathChime PR #4](https://github.com/tanjbmath/mathchime/pull/4) prototypes one shared Cross Link hive for two friends, alternating after a valid link or pass. No timer or leaderboard entries; all existing solo modes are unchanged. Private invite/reply codes exchange WebRTC setup; same-Wi-Fi first, with optional public STUN for direct Internet pairing and no configured relay or signaling service.
 - Type checking, 31 tests, offline build and simulated two-window play passed. Native WebRTC could not find usable connection candidates in the test environment. Two-device testing on the same Wi-Fi and different networks is pending. Do not treat this draft as live or tested across real devices.
