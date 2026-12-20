@@ -209,3 +209,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - [Lumvee: Epochs](https://tanjbmath.github.io/lumvee2/) now keeps Rowan, the day counter, and the save status inside the visible browser viewport at normal zoom. Resizes and page restores update the map height without interfering with pinch zoom. Save data and game rules were not changed.
 - JB approved [PR #71](https://github.com/tanjbmath/lumvee2/pull/71). [Release `63a73e7`](https://github.com/tanjbmath/lumvee2/commit/63a73e74c91fa3dfd4306678675daf693b01ca4a) · [verified Pages deployment](https://github.com/tanjbmath/lumvee2/actions/runs/50634033832). 427 tests passed and one emulator-only test was skipped. Reproduced with a simulated smaller visual viewport and synthetic profile in Chromium; checked Rowan after resize on the fixed build. Deployed HTML, settlement bundle and CSS matched the tested build. Physical Android tablet QA remains pending.
+
+## Handoff snapshot · 2026-12-20 (Malaysia) · Tide Chime co-op preview
+
+- [Draft MathChime PR #4](https://github.com/tanjbmath/mathchime/pull/4) prototypes one shared Cross Link hive for two friends, alternating after a valid link or pass. No timer or leaderboard entries; all existing solo modes are unchanged. Private invite/reply codes exchange WebRTC setup; same-Wi-Fi first, with optional public STUN for direct Internet pairing and no configured relay or signing service.
+- Type checking, 31 tests, offline build and simulated two-window play passed. Native WebRTC could not find usable connection candidates in the test environment. Two-device testing on the same Wi-Fi and different networks is pending. Do not treat this draft as live or tested across real devices.
