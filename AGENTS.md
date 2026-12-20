@@ -170,3 +170,8 @@ Keep each project's approved visual direction. For games, verify touch controls 
 ## Handoff snapshot · 2026-12-20 (Malaysia) · Tide Chime Pulse Count
 
 - JB added **Pulse Count**, the third mode in [Tide Chime](https://tanjbmath.github.io/mathchime/). Tap shuffled tiles in sequence and on the beat: Count, Odd, Even, or Prime. Rounds default to 60 seconds, with seven targets per wave. [Release `1dd0059`](https://github.com/tanjbmath/mathchime/commit/1dd00596c4920aaaa3b8ffb59dccaeff7a511c7b) updates both standalone HTML copies; the [Pages deployment](https://github.com/tanjbmath/mathchime/actions/runs/50576217132) succeeded. Device playtesting was not done in this check.
+
+## Handoff snapshot · 2026-12-20 (Malaysia) · Pulse Count timing feedback
+
+- [Tide Chime](https://tanjbmath.github.io/mathchime/) now distinguishes Good (quiet tile confirmation), Great (rim sweep), and Perfect (double gold outline, star sparks, and a starred HUD badge). The perimeter pulses at new chain tiers; the HUD says Chain rather than displaying ×. Reduced motion keeps static grade cues. Timing, scoring, audio, and other modes are unchanged.
+- JB approved [PR #2](https://github.com/tanjbmath/mathchime/pull/2). [Release `b06e6d7`](https://github.com/tanjbmath/mathchime/commit/b06e6d7e6a08d14523b55125c791602355739862) · [verified Pages deployment](https://github.com/tanjbmath/mathchime/actions/runs/50579154141). The published standalone matched the approved file; type-check, build, 23 tests, and Chromium phone-sized/desktop checks passed. Physical-device install or audio latency was not tested.
