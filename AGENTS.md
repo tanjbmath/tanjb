@@ -234,3 +234,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - A dedicated Metered app has the no-card Global 500 MB monthly trial active, with no paid overages. The dashboard showed its first quota renewal on 20 January 2027. The 20 GB tier requested a card and was not selected.
 - [Draft PR #6](https://github.com/tanjbmath/mathchime/pull/6) includes optional Metered credential delivery in addition to PeerJS Cloud room codes. All 36 tests passed, and a real request returned TURN servers. The cloud browser did not complete relay setup, so no real cross-network game has been verified and the draft has not been published. No provider key is stored in either repo.
+
+## Handoff snapshot · 2026-12-20 (Malaysia) · Tide Chime short rooms live
+
+- JB approved publishing [PR #6](https://github.com/tanjbmath/mathchime/pull/6). [Cross Link Co-op](https://tanjbmath.github.io/mathchime/?mode=cross&coop=1) defaults to a six-character PeerJS room code and host acceptance. TURN is available via the no-card Metered preview; a credential-service failure no longer prevents direct pairing. Manual invites remain available; solo modes and scores are unchanged.
+- Release [`08ae078`](https://github.com/tanjbmath/mathchime/commit/08ae078c510600af5e6c830b9d0873d25119996d). Both live HTML entry points match the tested build. 37 tests passed; simulated room flow and offline entry were checked at four sizes. Real Wi-Fi-to-cellular play and actual TURN selection still need two-device validation. The browser only receives a narrowly scoped browser-publishable configuration and temporary relay credentials; no signing secret is in the repo.
