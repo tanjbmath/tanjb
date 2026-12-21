@@ -359,3 +359,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - JB wants all proper finished buildings with a visible usable door to be enterable in first person. [Design draft PR #23](https://github.com/tanjbmath/gameon/pull/23) maps interiors by purpose and building era, with open stalls and pavilions staying walk-through and gates staying passages. Audit the actual rendered exterior variants before promising individual doors.
 - Proposed first playable batch: keep Rowan’s Cottage unchanged, then Greenroof Cottage, Woodcutters’ Shop, Owlcrest Schoolhouse, and Willowrest Clinic. Reuse lightweight room parts without reusing identical layouts. Guests enter independently with read-only access and only see each other when inside the same building. Town simulation and saves stay intact. This is a design draft, not implemented or deployed.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · First walkable GameOn interiors
+
+- JB approved the first playable batch from the interiors catalogue (#23). [GameOn draft PR #24](https://github.com/tanjbmath/gameon/pull/24) adds Forest-era Greenroof Cottage, Woodcutters’ Shop, Owlcrest Schoolhouse, and Willowrest Clinic as distinct first-person rooms. Rowan Cottage is unchanged. Face a door and use Open door (E or the touch button) to enter or return to the same street approach.
+- Rooms load on demand. Town time keeps running unless paused; no new yields, save fields, residents or network listeners. Later-era rooms, occupant activity and guest access to these four rooms are follow-up work; co-op draft #22 is separate. This is preview work, not merged or deployed.
