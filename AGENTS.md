@@ -277,3 +277,7 @@ JB now calls the project subagents by role. These names supersede the old nickna
 ## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn resident favor preview
 
 - JB chose **Help a resident** as GameOn’s first activity for the hero’s first-person town view. [Draft PR #19](https://github.com/tanjbmath/gameon/pull/19) now includes one optional parcel delivery: approach an outdoor resident, take their parcel, and follow the direction cue to Coppercross Market. The parcel survives view changes and reloads. Handing it over records a single thank-you in the Journal, without a timer, resource payout, or progress gate. The approved corner framing stays, and the draft is not live.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · Enterable Rowan Cottage preview
+
+- JB approved trying one furnished house before expanding to the town or co-op. [Draft GameOn PR #19](https://github.com/tanjbmath/gameon/pull/19) previews the red Forest-era Rowan Cottage: open the door in first person, walk around the room, talk to caretaker Mira, then return to the same street spot. The interior is loaded on demand and uses the existing renderer and original town props. Room position, furniture and conversation are not saved, other houses are unchanged, and co-op is not included. This is not live.
