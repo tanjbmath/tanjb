@@ -402,3 +402,7 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - [PR #26](https://github.com/tanjbmath/gameon/pull/26) shipped to [GameOn](https://tanjbmath.github.io/gameon/) in [release `56ca2ce`](https://github.com/tanjbmath/gameon/commit/56ca2ce5677eccdfecaec6a56850d3d1142fa8f0). The active hero's town model no longer appears in that hero’s first-person view; hands and other townsfolk remain visible. The **four-corners icon** next to **Look settings** toggles browser fullscreen. If the host app blocks fullscreen, open the game directly in Chrome.
 - The current campaign opens with an in-game Medieval town capture labeled Towns & Trials. Classic keeps the Epochs splash, and save data is unchanged. [Pages release workflow](https://github.com/tanjbmath/gameon/actions/runs/50818224318) passed. The fullscreen control was tested with Chromium touch emulation, not a physical Android device.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · Walk-through Forest tents
+
+- [Draft GameOn PR #27](https://github.com/tanjbmath/gameon/pull/27) lets the first-person hero walk underneath the finished Lantern Circle, Festival Pavilion and Storytellers’ Pavilion tents without a door prompt. The original full building footprint blocked the opening. Tent posts and solid furniture still block movement. Separate era models, construction, citizens’ routes and saves are unchanged. Not deployed.
