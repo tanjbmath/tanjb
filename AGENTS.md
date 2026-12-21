@@ -265,3 +265,7 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - JB asked to control a hero from first person with a joystick. [Draft GameOn PR #19](https://github.com/tanjbmath/gameon/pull/19) adds **Heroes → First-person view** for recruited heroes available in town. Use a floating left-side joystick to move and drag the right side to look; desktop also supports WASD and arrow keys. Town view restores the overhead camera.
 - This uses the existing 3D town, checks buildings, standing castle walls, water and map access, and changes no saves, combat or dungeon controls. Camera position is session-only. This draft is not merged or deployed.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn first-person walking visuals
+
+- [Draft GameOn PR #19](https://github.com/tanjbmath/gameon/pull/19) now previews the recruited hero’s original sleeves and hands swinging low as they walk in town. Swing follows actual movement, settles at rest, and stays static with reduced motion. No camera bob, weapons, combat, dungeon or save changes. The draft is not live.
