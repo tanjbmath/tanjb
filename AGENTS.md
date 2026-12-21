@@ -290,3 +290,9 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - JB requested standard desktop mouse-look with WASD and separate movement/look fingers on phones and tablets. [Draft PR #19](https://github.com/tanjbmath/gameon/pull/19) captures the desktop mouse for look without dragging; Esc releases it, E interacts, and drag/arrow-key controls remain as fallbacks. Touch stays split: left floating joystick, right-side drag, with simultaneous input. Portrait prompts the player to rotate, dismisses automatically in landscape, and allows continuing in portrait.
 - Verified real desktop mouse capture in Chromium, the denied-capture fallback, phone and tablet-sized rotation guidance, and two-finger walking and looking. Physical devices were not tested. This draft is not live.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn first-person town release
+
+- JB approved shipping the accumulated first-person work in [PR #19](https://github.com/tanjbmath/gameon/pull/19). [GameOn is live](https://tanjbmath.github.io/gameon/) at [release `1c484aa`](https://github.com/tanjbmath/gameon/commit/1c484aa7b7bc0fe964fd374696c3a54c13157c9a) ([successful Pages run](https://github.com/tanjbmath/gameon/actions/runs/50758199534)). Open **Heroes → First-person view** on a recruited hero available in town.
+- The release includes corner-framed walking hands, WASD and captured mouse-look (E interacts, Esc frees the mouse), split touch controls with an optional landscape prompt, a contextual Open/Interact button, one parcel favor and Journal entry, and a walkable Forest-era Rowan Cottage with Mira. Other houses, co-op and dungeon controls were not changed.
+- Verified the live HTML and all seven checked assets matched the reviewed production build. Local tests passed (537, one skipped); Chromium walkthroughs covered the cottage, parcel, mouse capture and two-finger touch. Physical devices were not tested.
