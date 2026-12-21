@@ -453,3 +453,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 ## Handoff snapshot · 2026-12-22 (Malaysia) — GameOn Zodiac garden flowers
 
 - [Draft PR #29](https://github.com/tanjbmath/gameon/pull/29) adds the 24 original Lumvee2 Zodiac plants to **Store → Zodiac Flowers** at 42 personal gold each. Direct purchases, no seeds, waiting or random draw. **Decorate → Flowers** plants three flowers at a time in the cottage garden; owned plants can be swapped for free. The existing fifty non-Zodiac varieties and the old Fernbank system are unchanged. Tested buying, planting and rendering all 24 original assets. Draft only, not deployed.
+
+## Handoff snapshot · 2026-12-22 (Malaysia) — GameOn rarity tiers and aim-to-place décor
+
+- Rebalanced personal Store prices in [draft PR #29](https://github.com/tanjbmath/gameon/pull/29). The four unlock tiers use the lowest of **all nine** district skills: Lv 3, 5, 7 and 9. Starter goods remain available immediately. Zodiac flowers cost 120 personal gold at Lv 9, replacing the earlier draft price of 42. Ownership already earned is preserved and items remain cosmetic.
+- **Decorate → Aim & place** works in first person inside the private cottage and on garden ground. The green/red footprint previews whether the aim point is clear; walls, fixtures, existing décor, the player, the doorway and garden gate cannot be blocked. Owners can move or put away items free. New placement coordinates save; old fitted spots stay compatible. This replaces the fixed-bed-only plan, while visitors remain read-only. Tested the skill gate, blocked gate placement and save/reload for both garden and interior. Draft only; not deployed.
