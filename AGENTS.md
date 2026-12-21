@@ -269,3 +269,7 @@ JB now calls the project subagents by role. These names supersede the old nickna
 ## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn first-person walking visuals
 
 - [Draft GameOn PR #19](https://github.com/tanjbmath/gameon/pull/19) now previews the recruited hero’s original sleeves and hands swinging low as they walk in town. Swing follows actual movement, settles at rest, and stays static with reduced motion. No camera bob, weapons, combat, dungeon or save changes. The draft is not live.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn first-person framing
+
+- JB asked to push both hero hands toward the screen edges. [Draft GameOn PR #19](https://github.com/tanjbmath/gameon/pull/19) now frames the hands in the lower outer corners on portrait and wide screens, with an asymmetric rest pose and a clear view down the middle. The steady camera, alternating walking swing and reduced-motion behavior remain. The draft is not deployed.
