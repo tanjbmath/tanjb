@@ -317,3 +317,9 @@ JB now calls the project subagents by role. These names supersede the old nickna
 ## Handoff snapshot · 2026-12-21 (Malaysia) · Child-friendly GameOn story text throughout
 
 - JB asked to apply the short, friendly style beyond first-person conversations. [Draft PR #20](https://github.com/tanjbmath/gameon/pull/20) also simplifies Rowan’s existing English, Malay and Chinese advice and era hints, visitor and incident messages, castle and town Journal stories, and dungeon guidance. Preserve the underlying rules, names, requirements, rewards, and old saved Journal entries. Review-gallery copy and MiniSTEP questions are out of scope. Production-build browser spot-check verified a visitor message and opening note in the Journal. Not live.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn first-person raids and dialogue live
+
+- [PR #20](https://github.com/tanjbmath/gameon/pull/20) merged as `adebe01` and is [live on GitHub Pages](https://tanjbmath.github.io/gameon/). During a Westwatch defense, the player can look through the hero’s eyes while the hero fights automatically. Walking and interactions return at the prior town or cottage position. The separate dungeon camera is unchanged.
+- First-person conversations with available residents, guards between raids, and Mira use short, friendly lines. The market parcel is optional. Rowan’s existing English, Malay and Chinese advice, town updates, Journal stories and dungeon prompts use the same child-friendly style. Game rules, rewards and existing saved entries are unchanged.
+- GitHub Pages passed its build and deploy checks. The live game’s HTML and main gameplay JavaScript and CSS matched the tested production build; 548 tests passed locally, one skipped.
