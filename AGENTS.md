@@ -474,3 +474,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - [Draft GameOn PR #30](https://github.com/tanjbmath/gameon/pull/30) adds optional first-person riverbank fishing. Face the water from a clear bank, cast with the existing interaction button or E, and reel in when the float dips. River perch is the only catch in this first version; the personal tally appears in Player.
 - No bait, purchases, wages, skill changes or co-op guest fishing. The town keeps running; walking away cancels the line. Existing fishing art is reused. Build and 607 tests passed with one skipped. Draft only; not merged or deployed.
+
+## Handoff snapshot · 2026-12-22 (Malaysia) — GameOn riverbank fishing released
+
+- [PR #30](https://github.com/tanjbmath/gameon/pull/30) is live in [GameOn](https://tanjbmath.github.io/gameon/) at [release `0e337e9`](https://github.com/tanjbmath/gameon/commit/0e337e9520ea39428b80b7b78edd0f403efa78fc). In first person, face the river from a clear bank, choose **Cast line**, then **Reel in** when there's a bite. River perch is the only fish; the catch tally saves under Player. This does not change wages, skills, or town progression; co-op guests cannot fish in this release.
+- [Build and Pages deployment](https://github.com/tanjbmath/gameon/actions/runs/50915184315) passed. The public HTML and fishing bundle matched the tested build. Desktop keyboard and emulated-touch browser tests verified casting, catching once, and the saved tally after reload.
