@@ -397,3 +397,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - [Draft PR #26](https://github.com/tanjbmath/gameon/pull/26) hides the selected hero's standing Westwatch model from all first-person town views, not just when a raid is being tracked. Hands, other residents and the overhead model remain visible. The mobile play overlay now offers browser Full screen; if an embedded tab blocks it, open GameOn directly in Chrome. The splash uses a different in-game Medieval town capture and says Towns & Trials; Classic retains its Epochs splash.
 - Chromium touch checks covered the local model, remaining guards, the real fullscreen toggle and blocked fallback, as well as both portrait and landscape splash images. Physical Android browser bars were not tested. This is a draft, not deployed.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn camera, fullscreen and town splash live
+
+- [PR #26](https://github.com/tanjbmath/gameon/pull/26) shipped to [GameOn](https://tanjbmath.github.io/gameon/) in [release `56ca2ce`](https://github.com/tanjbmath/gameon/commit/56ca2ce5677eccdfecaec6a56850d3d1142fa8f0). The active hero's town model no longer appears in that hero’s first-person view; hands and other townsfolk remain visible. The **four-corners icon** next to **Look settings** toggles browser fullscreen. If the host app blocks fullscreen, open the game directly in Chrome.
+- The current campaign opens with an in-game Medieval town capture labeled Towns & Trials. Classic keeps the Epochs splash, and save data is unchanged. [Pages release workflow](https://github.com/tanjbmath/gameon/actions/runs/50818224318) passed. The fullscreen control was tested with Chromium touch emulation, not a physical Android device.
