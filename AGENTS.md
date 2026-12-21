@@ -313,3 +313,7 @@ JB now calls the project subagents by role. These names supersede the old nickna
 ## Handoff snapshot · 2026-12-21 (Malaysia) · Child-friendly townsfolk dialogue
 
 - JB asked for GameOn dialogue that children can understand easily. [Draft PR #20](https://github.com/tanjbmath/gameon/pull/20) now uses everyday words, one or two short sentences per bubble, and gentle jokes rather than long explanations. Directions for the optional market parcel remain explicit. The revision is text-only and not deployed.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · Child-friendly GameOn story text throughout
+
+- JB asked to apply the short, friendly style beyond first-person conversations. [Draft PR #20](https://github.com/tanjbmath/gameon/pull/20) also simplifies Rowan’s existing English, Malay and Chinese advice and era hints, visitor and incident messages, castle and town Journal stories, and dungeon guidance. Preserve the underlying rules, names, requirements, rewards, and old saved Journal entries. Review-gallery copy and MiniSTEP questions are out of scope. Production-build browser spot-check verified a visitor message and opening note in the Journal. Not live.
