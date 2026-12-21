@@ -349,3 +349,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - [Draft GameOn PR #22](https://github.com/tanjbmath/gameon/pull/22) now lets a guest enter and leave Rowan Cottage independently in first person. Face the door and use **Open door** (E or touch). The host and guest see each other when inside together. Guests can walk around but cannot move furniture, start quests, or change either save. Other houses and dungeons remain out of scope.
 - The host checks the guest's access and movement while the existing cottage loads on demand. No added database listener, runtime dependency, or persistent door state. The production build and 558 local tests passed (one skipped). A simulated two-browser walkthrough covered both players entering and the guest leaving independently. Actual two-device WebRTC still needs a test. Not deployed.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn co-op nicknames
+
+- [Draft PR #22](https://github.com/tanjbmath/gameon/pull/22) adds an optional nickname when hosting or joining a first-person visit. The guest’s nickname appears in the approval request, and both nicknames appear above the characters outdoors and inside Rowan Cottage. Blank names keep the Host and Guest labels.
+- Nicknames are limited to 20 characters, remembered on the device separately from the town save, and shared only with the other player in the private visit. No account name, new database listener, or save migration is needed. Not deployed.
