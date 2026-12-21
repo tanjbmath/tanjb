@@ -443,3 +443,9 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - [Draft PR #29](https://github.com/tanjbmath/gameon/pull/29) now gives each field job distinct first-person movement and visual feedback. Rock mining visibly cuts away a larger slice on each strike and breaks off chunks. Deliveries show their carried items; sweeping, planting care, farming, fair setup and patrol have distinct responses. Payout and skill progression are unchanged.
 - Owlcrest adds a second paid job: enter the schoolhouse, sit at a desk, and correctly answer one Hard-only arithmetic question. The classroom reuses the canonical MiniSTEP arithmetic generator locally, with no difficulty picker, account requirement or student data. A correct answer pays once and advances Knowledge. Nothing deployed.
+
+## Handoff snapshot · 2026-12-22 (Malaysia) — GameOn store, classroom rounds and visitor work
+
+- [Draft PR #29](https://github.com/tanjbmath/gameon/pull/29) now uses a full ten-question MiniSTEP Hard arithmetic round in Owlcrest. Scores are 10/5/0 for first try, retry and missed answers. A completed round needs at least 70/100 to earn wages and Knowledge credit once.
+- **Player** shows district skill levels and equipped cosmetics. **Personal Store** sells cosmetic equipment plus interior and exterior decorations with earned gold only; equip from Player or place with Decorate at home. The town’s finances are unaffected.
+- Guests can still explore and enter shared buildings. **Work** offers repeatable jobs in the host scene. The guest keeps base wages and skill credit in their own save; no store, decoration editing, or writes to the host town. Verified in a simulated-host browser; real two-device network test still pending. Draft only, not deployed.
