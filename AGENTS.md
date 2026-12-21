@@ -333,3 +333,9 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - JB approved implementing all four audit recommendations. [Draft PR #21](https://github.com/tanjbmath/gameon/pull/21) adds named focus prompts for visible interactions, viewport-relative touch turning with a saved look-speed slider and portrait preference, steady framing during dialogue, and explicit raid/return/control-restored messages. The camera stays through the hero’s eyes.
 - Added a repeatable evening favor: pick up a lantern on the west road, follow the guide to the Westwatch keeper, and watch the keeper light the post. The lantern can be carried past dawn, survives reloading, and gives a Journal entry rather than resources. Existing raid rules, dungeon controls, Classic and town progression are unchanged. Draft only; not live.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn first-person polish live
+
+- [PR #21](https://github.com/tanjbmath/gameon/pull/21) merged as `e2d7acd` and is [live](https://tanjbmath.github.io/gameon/). In Heroes → First-person view, nearby visible targets show a named action; dialogue leaves the view in place. Look speed and the rotation-reminder choice are saved on the device, and touch turning is consistent across orientations. Raid messages say what the hero is doing and when movement returns. Dungeon controls and town progression are unchanged.
+- The repeatable dusk favor starts on the west road: take a lantern to the Westwatch keeper and see the post light up. No countdown or resource reward; a carried lantern survives reload and a handoff leaves a Journal entry.
+- [GitHub Pages run](https://github.com/tanjbmath/gameon/actions/runs/50770765147) passed. The live entry page, gameplay JavaScript, CSS, and lantern model matched the reviewed release build. The phone-sized Chromium smoke test opened the first-person view, dusk favor guide, and Look settings.
