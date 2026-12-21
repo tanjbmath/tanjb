@@ -285,3 +285,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 ## Handoff snapshot · 2026-12-21 (Malaysia) · One first-person interaction button
 
 - JB removed Rowan Cottage’s exit panel and persistent Leave button. In [draft PR #19](https://github.com/tanjbmath/gameon/pull/19), one small contextual button says **Open** only when the hero is close and facing the door, from either side. It says **Interact** near a resident or at the parcel handoff; no available action means no button. Desktop E uses the same action. Browser-verified facing on both sides, Mira, an outdoor resident, and parcel pickup. Still not live.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn desktop and touch camera controls
+
+- JB requested standard desktop mouse-look with WASD and separate movement/look fingers on phones and tablets. [Draft PR #19](https://github.com/tanjbmath/gameon/pull/19) captures the desktop mouse for look without dragging; Esc releases it, E interacts, and drag/arrow-key controls remain as fallbacks. Touch stays split: left floating joystick, right-side drag, with simultaneous input. Portrait prompts the player to rotate, dismisses automatically in landscape, and allows continuing in portrait.
+- Verified real desktop mouse capture in Chromium, the denied-capture fallback, phone and tablet-sized rotation guidance, and two-finger walking and looking. Physical devices were not tested. This draft is not live.
