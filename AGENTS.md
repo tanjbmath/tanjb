@@ -249,3 +249,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - JB reported that district allocations consumed too little, leaving excess gold in the treasury. [Draft PR #17](https://github.com/tanjbmath/gameon/pull/17) keeps the first 30 foreground minutes unchanged, then phases in a higher gold contribution from work and trade. Higher-level projects spend more from district funds. No retroactive deduction, slider-linking change, or change to dungeon rewards.
 - A seeded four-hour 1× simulation (walking skipped) left 9,945 gold in the treasury versus 17,015 before, with matching district levels and watch rank. The extra contribution is earmarked for districts; this is not a cap on district reserves. The draft is not merged or deployed.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn landmark store and town planning preview
+
+- JB wants a top-bar store that gives surplus treasury gold a use. [Draft PR #18](https://github.com/tanjbmath/gameon/pull/18) exposes the 40 existing Lumvee2 landmarks in GameOn as cosmetic commissions. Equipment is a future tab. Crews build on safe owned land first; only obsolete unoccupied décor can be cleared when no open lot fits. Important buildings and heritage are protected, and unsited orders cost nothing or are refunded. No changes to Lumvee2 or live GameOn.
+- Placement was already automatic. The draft keeps Forest organic, favours road-facing lots from Medieval, then prioritises aligned rows from Industrial onward. The legal-placement fallback remains; existing buildings and era rebuilds stay where they are. This is separate from the district funding draft (#17).
