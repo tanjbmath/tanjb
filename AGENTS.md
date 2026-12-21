@@ -244,3 +244,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - JB approved [PR #1](https://github.com/tanjbmath/home/pull/1). [Project Arcade](https://tanjbmath.github.io/home/) now shows real captures of a Tide Chime Cross Link round, MiniSTEP's Foxwood Village, STEP's built-in sample workspace, and NumVote's built-in response sample. No student or account data is in the shots. Lumvee artwork, all Try buttons, and full-site links are unchanged.
 - [Release `37c8751`](https://github.com/tanjbmath/home/commit/37c875120485853a64a1f6576816e5fe547c5384) · [Pages deployment](https://github.com/tanjbmath/home/actions/runs/50663425468). Tested desktop and phone layouts; live HTML and all four screenshots match the approved preview. The installable homepage shell caches the new images.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn district gold balance preview
+
+- JB reported that district allocations consumed too little, leaving excess gold in the treasury. [Draft PR #17](https://github.com/tanjbmath/gameon/pull/17) keeps the first 30 foreground minutes unchanged, then phases in a higher gold contribution from work and trade. Higher-level projects spend more from district funds. No retroactive deduction, slider-linking change, or change to dungeon rewards.
+- A seeded four-hour 1× simulation (walking skipped) left 9,945 gold in the treasury versus 17,015 before, with matching district levels and watch rank. The extra contribution is earmarked for districts; this is not a cap on district reserves. The draft is not merged or deployed.
