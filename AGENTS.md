@@ -406,3 +406,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 ## Handoff snapshot · 2026-12-21 (Malaysia) · Walk-through Forest tents
 
 - [Draft GameOn PR #27](https://github.com/tanjbmath/gameon/pull/27) lets the first-person hero walk underneath the finished Lantern Circle, Festival Pavilion and Storytellers’ Pavilion tents without a door prompt. The original full building footprint blocked the opening. Tent posts and solid furniture still block movement. Separate era models, construction, citizens’ routes and saves are unchanged. Not deployed.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn Forest tents live
+
+- [PR #27](https://github.com/tanjbmath/gameon/pull/27) is live in [GameOn](https://tanjbmath.github.io/gameon/) at [release `be5430f`](https://github.com/tanjbmath/gameon/commit/be5430f7b175f264f798a93b56ebc560f030e715). First-person players can walk under the finished Lantern Circle, Festival Pavilion and Storytellers’ Pavilion Forest tents without a door prompt. Posts and solid furniture still block movement. Later-era models, building placement, NPC routes and saves are unchanged.
+- The production build and [Pages release checks](https://github.com/tanjbmath/gameon/actions/runs/50824875435) passed. Keyboard and simulated touch both walked under the existing Lantern Circle and out the other side.
