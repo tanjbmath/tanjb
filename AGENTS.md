@@ -309,3 +309,7 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - JB requested first-person conversations with townsfolk. [Draft PR #20](https://github.com/tanjbmath/gameon/pull/20) retains the raid camera and adds short contextual lines for available outdoor residents, Westwatch guards between raids, and Mira inside Rowan Cottage. Named voices, current roles and work, season and local era supply varied lines. Talking doesn’t pause town work or change resources. The existing market parcel is an explicit opt-in after a greeting, not assigned by saying hello.
 - Browser-verified with Maple: normal conversation, optional parcel offer, explicit acceptance and a different next line. Not live.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · Child-friendly townsfolk dialogue
+
+- JB asked for GameOn dialogue that children can understand easily. [Draft PR #20](https://github.com/tanjbmath/gameon/pull/20) now uses everyday words, one or two short sentences per bubble, and gentle jokes rather than long explanations. Directions for the optional market parcel remain explicit. The revision is text-only and not deployed.
