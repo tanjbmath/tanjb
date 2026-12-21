@@ -364,3 +364,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - JB approved the first playable batch from the interiors catalogue (#23). [GameOn draft PR #24](https://github.com/tanjbmath/gameon/pull/24) adds Forest-era Greenroof Cottage, Woodcutters’ Shop, Owlcrest Schoolhouse, and Willowrest Clinic as distinct first-person rooms. Rowan Cottage is unchanged. Face a door and use Open door (E or the touch button) to enter or return to the same street approach.
 - Rooms load on demand. Town time keeps running unless paused; no new yields, save fields, residents or network listeners. Later-era rooms, occupant activity and guest access to these four rooms are follow-up work; co-op draft #22 is separate. This is preview work, not merged or deployed.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn working-town interiors preview
+
+- JB asked to continue the walkable interior work. [Draft PR #24](https://github.com/tanjbmath/gameon/pull/24) now contains both solo Forest batches: the first four rooms plus Windwhistle Mill, Coppercross Weigh House, Firefly Lodge and Rangers’ Lodge. Visual highlights are the turning mill wheel, beam balance, lodge stage and trail map. The weigh house and Firefly Lodge open at their off-centre exterior doors, not at the forge or patio.
+- This is a preview, not merged or deployed. Open market stalls and garden gates do not open room scenes. Existing saves, town simulation, Rowan Cottage and Classic remain unchanged. Later-era variants, public landmarks, live room occupants and co-op access for the new rooms are still separate work.
