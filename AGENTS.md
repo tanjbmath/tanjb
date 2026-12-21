@@ -304,3 +304,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 ## Handoff snapshot · 2026-12-21 (Malaysia) · Raid spectating through the hero’s eyes
 
 - JB chose **Through the hero’s eyes**, superseding the behind-the-hero preview. [Draft PR #20](https://github.com/tanjbmath/gameon/pull/20) follows the defender’s eye position and shows the hero’s hands and equipped weapon on the existing strike timing. The hero fights automatically; look stays with the player, and movement resumes at the previous street or cottage position. Raid outcomes and controls outside this view are unchanged. Not deployed.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · Townsfolk dialogue preview
+
+- JB requested first-person conversations with townsfolk. [Draft PR #20](https://github.com/tanjbmath/gameon/pull/20) retains the raid camera and adds short contextual lines for available outdoor residents, Westwatch guards between raids, and Mira inside Rowan Cottage. Named voices, current roles and work, season and local era supply varied lines. Talking doesn’t pause town work or change resources. The existing market parcel is an explicit opt-in after a greeting, not assigned by saying hello.
+- Browser-verified with Maple: normal conversation, optional parcel offer, explicit acceptance and a different next line. Not live.
