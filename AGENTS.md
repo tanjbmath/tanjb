@@ -434,3 +434,7 @@ JB now calls the project subagents by role. These names supersede the old nickna
 - District leads offer optional, repeatable jobs. One skill per district; **10 completed jobs in that district per level**, including repeats. Higher skill raises later wages in that district only. Wages go to the resident's personal purse.
 - The resident owns a cottage with a fenced garden. Use personal wages for interior and exterior decorations; re-placing owned items is free. The first design uses fixed fitting spots, not freeform furniture editing. Private home decorating never gives guests write access to the town or save.
 - These are the approved design decisions for the in-progress resident draft, not a live release. Keep the existing public build in place until release is approved.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) — GameOn cottage rest
+
+- The private cottage bed supports **Lie down** and **Get up** (or **E**) in [draft PR #29](https://github.com/tanjbmath/gameon/pull/29). Rest changes the first-person view only; the town clock and NPC routines proceed normally, and no time skips or rewards are applied. Chromium verified getting up again and the town clock advancing during rest. Not deployed.
