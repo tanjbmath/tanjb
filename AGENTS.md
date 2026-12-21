@@ -281,3 +281,7 @@ JB now calls the project subagents by role. These names supersede the old nickna
 ## Handoff snapshot · 2026-12-21 (Malaysia) · Enterable Rowan Cottage preview
 
 - JB approved trying one furnished house before expanding to the town or co-op. [Draft GameOn PR #19](https://github.com/tanjbmath/gameon/pull/19) previews the red Forest-era Rowan Cottage: open the door in first person, walk around the room, talk to caretaker Mira, then return to the same street spot. The interior is loaded on demand and uses the existing renderer and original town props. Room position, furniture and conversation are not saved, other houses are unchanged, and co-op is not included. This is not live.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · One first-person interaction button
+
+- JB removed Rowan Cottage’s exit panel and persistent Leave button. In [draft PR #19](https://github.com/tanjbmath/gameon/pull/19), one small contextual button says **Open** only when the hero is close and facing the door, from either side. It says **Interact** near a resident or at the parcel handoff; no available action means no button. Desktop E uses the same action. Browser-verified facing on both sides, Mira, an outdoor resident, and parcel pickup. Still not live.
