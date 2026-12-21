@@ -438,3 +438,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 ## Handoff snapshot · 2026-12-21 (Malaysia) — GameOn cottage rest
 
 - The private cottage bed supports **Lie down** and **Get up** (or **E**) in [draft PR #29](https://github.com/tanjbmath/gameon/pull/29). Rest changes the first-person view only; the town clock and NPC routines proceed normally, and no time skips or rewards are applied. Chromium verified getting up again and the town clock advancing during rest. Not deployed.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) — GameOn job animations and Owlcrest class
+
+- [Draft PR #29](https://github.com/tanjbmath/gameon/pull/29) now gives each field job distinct first-person movement and visual feedback. Rock mining visibly cuts away a larger slice on each strike and breaks off chunks. Deliveries show their carried items; sweeping, planting care, farming, fair setup and patrol have distinct responses. Payout and skill progression are unchanged.
+- Owlcrest adds a second paid job: enter the schoolhouse, sit at a desk, and correctly answer one Hard-only arithmetic question. The classroom reuses the canonical MiniSTEP arithmetic generator locally, with no difficulty picker, account requirement or student data. A correct answer pays once and advances Knowledge. Nothing deployed.
