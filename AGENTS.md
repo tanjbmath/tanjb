@@ -300,3 +300,7 @@ JB now calls the project subagents by role. These names supersede the old nickna
 ## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn raid spectator preview
 
 - JB asked to stay at ground level when the selected hero is called to defend. [Draft PR #20](https://github.com/tanjbmath/gameon/pull/20) follows the actual defender at Westwatch while retaining look control. The existing simulation handles movement and attacks; player movement and nearby interactions return only when the hero is available again, from the original street or cottage spot. An ongoing defense can also be opened from Heroes → Spectate raid. Combat rules, rewards, saves and dungeon controls are unchanged. This is not live.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · Raid spectating through the hero’s eyes
+
+- JB chose **Through the hero’s eyes**, superseding the behind-the-hero preview. [Draft PR #20](https://github.com/tanjbmath/gameon/pull/20) follows the defender’s eye position and shows the hero’s hands and equipped weapon on the existing strike timing. The hero fights automatically; look stays with the player, and movement resumes at the previous street or cottage position. Raid outcomes and controls outside this view are unchanged. Not deployed.
