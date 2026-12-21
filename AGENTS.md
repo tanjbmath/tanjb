@@ -273,3 +273,7 @@ JB now calls the project subagents by role. These names supersede the old nickna
 ## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn first-person framing
 
 - JB asked to push both hero hands toward the screen edges. [Draft GameOn PR #19](https://github.com/tanjbmath/gameon/pull/19) now frames the hands in the lower outer corners on portrait and wide screens, with an asymmetric rest pose and a clear view down the middle. The steady camera, alternating walking swing and reduced-motion behavior remain. The draft is not deployed.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn resident favor preview
+
+- JB chose **Help a resident** as GameOn’s first activity for the hero’s first-person town view. [Draft PR #19](https://github.com/tanjbmath/gameon/pull/19) now includes one optional parcel delivery: approach an outdoor resident, take their parcel, and follow the direction cue to Coppercross Market. The parcel survives view changes and reloads. Handing it over records a single thank-you in the Journal, without a timer, resource payout, or progress gate. The approved corner framing stays, and the draft is not live.
