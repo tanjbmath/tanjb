@@ -369,3 +369,9 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - JB asked to continue the walkable interior work. [Draft PR #24](https://github.com/tanjbmath/gameon/pull/24) now contains both solo Forest batches: the first four rooms plus Windwhistle Mill, Coppercross Weigh House, Firefly Lodge and Rangers’ Lodge. Visual highlights are the turning mill wheel, beam balance, lodge stage and trail map. The weigh house and Firefly Lodge open at their off-centre exterior doors, not at the forge or patio.
 - This is a preview, not merged or deployed. Open market stalls and garden gates do not open room scenes. Existing saves, town simulation, Rowan Cottage and Classic remain unchanged. Later-era variants, public landmarks, live room occupants and co-op access for the new rooms are still separate work.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn Medieval interiors preview
+
+- JB asked to continue and check coverage. [Draft PR #24](https://github.com/tanjbmath/gameon/pull/24) now previews eight Forest and four Medieval interiors, plus the already-live Rowan Cottage. New Medieval rooms are Greenroof Stone Cottage (loom and hearth), Owlcrest Scriptorium (manuscripts and lectern), Willowrest Infirmary (remedy shelf and screened bed), and Firefly Inn (hearth and tavern counter).
+- The room follows the site's actual finished exterior, not the overall town era. Owlcrest and Willowrest use fitted timber doors on the street side of their shared model; the prompt waits for the matching model and door. Desktop Chromium and simulated touch walkthroughs covered entry, movement and same-door exit. No save format, town progression or co-op changes.
+- Not merged or deployed. Remaining proper buildings, castle and other enclosed landmarks, Industrial through Space variants, and guest access are not covered by this draft. Open stalls and gates do not count as rooms.
