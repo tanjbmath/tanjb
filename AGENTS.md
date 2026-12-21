@@ -354,3 +354,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 
 - [Draft PR #22](https://github.com/tanjbmath/gameon/pull/22) adds an optional nickname when hosting or joining a first-person visit. The guest’s nickname appears in the approval request, and both nicknames appear above the characters outdoors and inside Rowan Cottage. Blank names keep the Host and Guest labels.
 - Nicknames are limited to 20 characters, remembered on the device separately from the town save, and shared only with the other player in the private visit. No account name, new database listener, or save migration is needed. Not deployed.
+
+## Handoff snapshot · 2026-12-21 (Malaysia) · GameOn walkable town interiors plan
+
+- JB wants all proper finished buildings with a visible usable door to be enterable in first person. [Design draft PR #23](https://github.com/tanjbmath/gameon/pull/23) maps interiors by purpose and building era, with open stalls and pavilions staying walk-through and gates staying passages. Audit the actual rendered exterior variants before promising individual doors.
+- Proposed first playable batch: keep Rowan’s Cottage unchanged, then Greenroof Cottage, Woodcutters’ Shop, Owlcrest Schoolhouse, and Willowrest Clinic. Reuse lightweight room parts without reusing identical layouts. Guests enter independently with read-only access and only see each other when inside the same building. Town simulation and saves stay intact. This is a design draft, not implemented or deployed.
