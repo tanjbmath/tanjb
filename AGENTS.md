@@ -449,3 +449,7 @@ JB now calls the project subagents by role. These names supersede the old nickna
 - [Draft PR #29](https://github.com/tanjbmath/gameon/pull/29) now uses a full ten-question MiniSTEP Hard arithmetic round in Owlcrest. Scores are 10/5/0 for first try, retry and missed answers. A completed round needs at least 70/100 to earn wages and Knowledge credit once.
 - **Player** shows district skill levels and equipped cosmetics. **Personal Store** sells cosmetic equipment plus interior and exterior decorations with earned gold only; equip from Player or place with Decorate at home. The town’s finances are unaffected.
 - Guests can still explore and enter shared buildings. **Work** offers repeatable jobs in the host scene. The guest keeps base wages and skill credit in their own save; no store, decoration editing, or writes to the host town. Verified in a simulated-host browser; real two-device network test still pending. Draft only, not deployed.
+
+## Handoff snapshot · 2026-12-22 (Malaysia) — GameOn Zodiac garden flowers
+
+- [Draft PR #29](https://github.com/tanjbmath/gameon/pull/29) adds the 24 original Lumvee2 Zodiac plants to **Store → Zodiac Flowers** at 42 personal gold each. Direct purchases, no seeds, waiting or random draw. **Decorate → Flowers** plants three flowers at a time in the cottage garden; owned plants can be swapped for free. The existing fifty non-Zodiac varieties and the old Fernbank system are unchanged. Tested buying, planting and rendering all 24 original assets. Draft only, not deployed.
