@@ -516,3 +516,7 @@ JB now calls the project subagents by role. These names supersede the old nickna
 ## Handoff snapshot · 2026-12-22 (Malaysia) — GameOn job-first guide
 
 - In [draft PR #31](https://github.com/tanjbmath/gameon/pull/31), an accepted district job takes priority in first person. Story progress and carried quest items are preserved, even on reload; the same story step returns automatically after handing in or leaving the job. Players can read the Journal during work, but cannot switch stories until the current job ends. This is not deployed.
+
+## Handoff snapshot · 2026-12-22 (Malaysia) — GameOn district leads
+
+- [Draft PR #31](https://github.com/tanjbmath/gameon/pull/31) gives every district lead a regular outdoor meeting spot near its familiar landmark. Most of the time they are available there; they sometimes take a short walk or do a normal work round and come back. Westwatch can still leave for a raid. The job guide follows the available hand-in recipient and falls back to the meeting spot. The Jobs panel names the landmarks. Local simulation verified posts, walks and returns; Chromium verified talking to Moss and accepting work at the Timberworks post. Not deployed.
