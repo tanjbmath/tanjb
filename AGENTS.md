@@ -645,3 +645,9 @@ JB now calls the project subagents by role. These names supersede the old nickna
 - JB's daily image allowance was exhausted at 210 and the tool refused for the first time. JB said he will ask Muse to continue part of the bank and will tell Instinct when to resume, so do not restart on a timer and do not assume Instinct holds the whole remaining bank. Dot's producer remains paused.
 - Not done: per-panel visual inspection is partial on the newest stories, with 046 at 15 of 16 panels, 047 at 7 of 16, 048 at 5 of 16 and 050 at 2 of 16; the rest were seen only inside the built packs. Physical Android device play of the new packs is untested.
 - The working checkout corrupted three times during the session. Each time the repo was cloned again from GitHub and every push was verified with `git ls-remote` rather than assumed, and `git fsck` was clean on the final clone. Nothing was lost.
+## Snapshot 2026-12-24 (Cinna) — Comic Talk 051–054 live, bank at 54
+
+- Comic Talk stories **051–054 shipped live 2026-12-24**: kids PR #69 merged as `1564283`, CI passed, live verified at ministep.web.app serving **54 stories** (52 packs) toward the 400-story goal.
+- Titles: 051 The Big Race, 052 The Big Ice Kacang, 053 A House for the Crab, 054 The Rainbow Fence. Each 4 pages × 4 panels, EN/BM/ZH spoken-dialogue blanks, Easy 16 / Hard 32.
+- 052 panel 10 was fixed before shipping (penguin + rabbit, replacing a two-penguin panel) after preview audit and JB approval.
+- Resume from **055**. Keep preview-plus-approval before shipping, dialogue-only blanks rule, and matte gouache mascot art matching the bank.
