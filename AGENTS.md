@@ -651,3 +651,8 @@ JB now calls the project subagents by role. These names supersede the old nickna
 - Titles: 051 The Big Race, 052 The Big Ice Kacang, 053 A House for the Crab, 054 The Rainbow Fence. Each 4 pages × 4 panels, EN/BM/ZH spoken-dialogue blanks, Easy 16 / Hard 32.
 - 052 panel 10 was fixed before shipping (penguin + rabbit, replacing a two-penguin panel) after preview audit and JB approval.
 - Resume from **055**. Keep preview-plus-approval before shipping, dialogue-only blanks rule, and matte gouache mascot art matching the bank.
+## Snapshot 2026-12-24 (Cinna) — Comic Talk 055–064 live, bank at 64
+
+- Comic Talk stories **055–064 shipped live 2026-12-24**: kids PR #70 merged as `bc4c80c`, live verified at ministep.web.app serving **64 stories** toward the 400-story goal.
+- In-game check: story **058 The Sleepy Cat** played in game, page 1 completed **4/4**.
+- Resume from **065**. Keep preview-plus-approval before shipping, dialogue-only blanks rule, and matte gouache mascot art matching the bank.
