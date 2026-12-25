@@ -675,3 +675,9 @@ JB now calls the project subagents by role. These names supersede the old nickna
 - **084 The Lantern Parade is parked and not in the repo.** Muni the cat and Kenit the sparrow make paper lanterns, one tears and its candle goes out, they patch it with a leaf and a firefly, then join the parade. Its story JSON is written and validated and 14 of its 16 panels are drawn; panels 13 and 16 hit the 210-image daily limit. Resume from **084**, then 085.
 - The image tool refused at 210 for the day and resets at local midnight. JB starts the next run himself, so do not auto-resume on a timer.
 - The GitHub push token lives in JB's vault as "GitHub push token (kids repo)". Do not leave the extracted token or a plaintext `.git-credentials` on disk between runs; pull it from the vault when pushing and delete it afterwards. Browser sign-in to github.com does not work for this account, because it refuses password sign-in.
+
+## Snapshot 2026-12-25 — Comic Talk 084–093 live (Cinna)
+
+- Cinna's next 10 stories were first numbered 075–084, but Instinct had already shipped different stories 075–083 to `tanjbmath/kids` main (bank 83), so Cinna's set was renumbered **084–093** before shipping to avoid overwriting/mismatching pack IDs: 084 The Mangosteen Basket, 085 Kite in the Paddy Field, 086 The Night Market Lanterns, 087 Helping the Fireflies, 088 The Little Sampan, 089 The Banana Leaf Umbrella, 090 Counting Starfruit, 091 The Muddy Buffalo Bath, 092 A Song for the Rain Tree, 093 The Village Library Cart.
+- Shipped live 2026-12-25: kids PR #72 merged `363627a`, bank **93/400** stories at ministep.web.app. Resume numbering at **094**.
+- **Check kids main / live pack-index before numbering any new Comic Talk stories** — multiple agents ship in parallel and numbers collide (Instinct 075–083 vs Cinna's original 075–084). The parked "084 The Lantern Parade" noted above now also collides and must be renumbered to 094 or later if resumed.
