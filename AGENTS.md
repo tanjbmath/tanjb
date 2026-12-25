@@ -656,3 +656,11 @@ JB now calls the project subagents by role. These names supersede the old nickna
 - Comic Talk stories **055–064 shipped live 2026-12-24**: kids PR #70 merged as `bc4c80c`, live verified at ministep.web.app serving **64 stories** toward the 400-story goal.
 - In-game check: story **058 The Sleepy Cat** played in game, page 1 completed **4/4**.
 - Resume from **065**. Keep preview-plus-approval before shipping, dialogue-only blanks rule, and matte gouache mascot art matching the bank.
+
+## Snapshot 2026-12-25 — MiniSTEP Comic Talk 065-074 live
+
+- Comic Talk stories 065-074 shipped live at ministep.web.app. Kids PR #71 merged as `6a627fa`.
+- Bank: **74/400 stories**. Resume next story at **075**.
+- Titles: 065 The Durian Surprise, 066 The Batik Scarf, 067 Coconut Bowling, 068 Baby Turtle to the Sea, 069 The Rambutan Treehouse, 070 The Shadow Puppet Show, 071 The Baby Elephant's Bath, 072 The Hornbill's New Nest, 073 Roti Canai Morning, 074 Planting the Chili Seeds.
+- Each story: 4 pages x 4 panels, EN/BM/ZH spoken-dialogue blanks, Easy 16 / Hard 32. Preview-approved by JB before shipping; validator and model tests passed; live verified after merge.
+
